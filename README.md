@@ -1,4 +1,3 @@
-@"
 # 🎬 Cinema Bot
 
 Telegram orqali kinolarni qidirish, ko'rish va boshqarish uchun **Aiogram** asosida yozilgan asinxron Telegram bot.
@@ -13,24 +12,3 @@ Telegram orqali kinolarni qidirish, ko'rish va boshqarish uchun **Aiogram** asos
 - **Python 3.10+**
 - **Aiogram** (Telegram Bot API)
 - **SQLite / Database API**
-
-## 🚀 Ishga tushirish
-
-1. Repozitoriyni klonlang:
-   \`\`\`bash
-   git clone https://github.com/bekhadev/cinema-bot.git
-   cd cinema-bot
-   \`\`\`
-
-2. Virtual muhit yarating va kutubxonalarni o'rnating:
-   \`\`\`bash
-   python -m venv venv
-   venv\Scripts\activate
-   pip install -r requirements.txt
-   \`\`\`
-
-3. \`data/config.py\` fayliga bot tokeni va admin IDlarini kiriting, so'ng botni ishga tushiring:
-   \`\`\`bash
-   python app.py
-   \`\`\`
-"@ | Out-File -FilePath README.md -Encoding utf8
